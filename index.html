@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My GitHub Pages</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.0.0/dist/model-viewer.min.js"></script>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -11,10 +12,17 @@
       text-align: center;
       padding: 50px;
     }
+    model-viewer {
+      width: 100%;
+      height: 500px;
+    }
   </style>
 </head>
 <body>
   <h1>Welcome to My GitHub Page!</h1>
-  <p>This is a simple webpage hosted on GitHub Pages.</p>
+  <p>This is a 3D model hosted on GitHub Pages:</p>
+  
+  <model-viewer src="https://github.com/ngocduy123789-gif/ngocduy/blob/main/tt.usdz" alt="A 3D model" auto-rotate camera-controls background-color="#f0f0f0"></model-viewer>
 </body>
 </html>
+
